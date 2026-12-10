@@ -1,7 +1,5 @@
 package clear_architecture.task7;
 
-import clear_architecture.task6.RobotApi;
-
 import java.util.List;
 
 public class Main {
